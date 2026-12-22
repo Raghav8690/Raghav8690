@@ -1,42 +1,53 @@
 name: Update profile cards
 
+# Retro-tech palette (from profile_inspiration.jpeg + Coding wallpaper.jpeg):
+# navy #0F1030 · orange #FF7A29 · teal #12C2B2 · purple #5B2CB4 · cream #F8F3E6
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */6 * * *" # every 6 hours so streak / totals never go stale
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-cards.yml" # regenerate with new colours on theme changes
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
 jobs:
   cards:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
 
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=Raghav8690&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&hide_border=true&bg_color=0B1D33&title_color=5EE6D0&text_color=E8F1F8&icon_color=FFB454
+          options: username=Raghav8690&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&hide_border=true&bg_color=0F1030&title_color=FF7A29&text_color=F8F3E6&icon_color=12C2B2
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=Raghav8690&layout=compact&langs_count=6&hide=jupyter%20notebook,html&hide_border=true&bg_color=0B1D33&title_color=5EE6D0&text_color=E8F1F8
+          options: username=Raghav8690&layout=compact&langs_count=6&hide=jupyter%20notebook,html&hide_border=true&bg_color=0F1030&title_color=FF7A29&text_color=F8F3E6
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=Raghav8690&hide_border=true&background=0B1D33&ring=5EE6D0&fire=FFB454&currStreakNum=E8F1F8&sideNums=E8F1F8&currStreakLabel=5EE6D0&sideLabels=B5CBDD&dates=7F9BB3&stroke=17466B
+          options: user=Raghav8690&hide_border=true&background=0F1030&ring=12C2B2&fire=FF7A29&currStreakNum=F8F3E6&sideNums=F8F3E6&currStreakLabel=FF7A29&sideLabels=AEB6E8&dates=8B93C9&stroke=3B2E7A
           path: profile/streak.svg
 
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: Raghav8690
-          outputs: "profile/activity.svg?color_snake=#FFB454&color_dots=#132B47,#14505C,#1C8479,#2FB6A3,#5EE6D0"
+          outputs: "profile/activity.svg?color_snake=#FF7A29&color_dots=#2A2456,#0E7C86,#12C2B2,#FFB454,#FF7A29"
 
       - name: Commit cards
         run: |

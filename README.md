@@ -1,86 +1,79 @@
 <a href="https://portfolio-livid-pi-w0ek7wcxaa.vercel.app/">
-  <img src="banner.svg" width="100%" alt="Rahul Singh Rajpurohit, AI/ML intern and Data Science student in Mumbai">
+  <img src="banner.svg" width="100%" alt="Rahul Singh Rajpurohit — AI/ML intern and Data Science student in Mumbai. Retro-web banner with a pixel computer.">
 </a>
 
-<p align="center"><a href="https://portfolio-livid-pi-w0ek7wcxaa.vercel.app/"><b>Sail through my 3D portfolio</b></a></p>
+<p align="center">
+  <a href="https://portfolio-livid-pi-w0ek7wcxaa.vercel.app/"><img src="https://img.shields.io/badge/3D_PORTFOLIO-FF7A29?style=for-the-badge&logo=vercel&logoColor=141432" alt="3D portfolio"></a>
+  <a href="mailto:rajrahul32686@gmail.com"><img src="https://img.shields.io/badge/EMAIL-5B2CB4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://leetcode.com/Rahul_8690"><img src="https://img.shields.io/badge/LeetCode-0E7C86?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+  <a href="https://github.com/Raghav8690"><img src="https://img.shields.io/badge/GITHUB-141432?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
-## About me
+## `> HELLO_WORLD`
 
-I’m a B.E. student in AI and Data Science at Thakur College of Engineering and Technology, Mumbai (graduating 2027, CGPI 9.17). I work on search, computer vision and agentic AI, and I like turning them into things people can actually use. I’m open to AI/ML and software engineering opportunities.
+```bash
+$ whoami
+Rahul Singh Rajpurohit — B.E. AI & Data Science, TCET Mumbai (2027) · CGPI 9.17
+$ cat mission.txt
+Building search, computer-vision and agentic-AI systems — then shipping them
+as things people can actually use. Open to AI/ML & software-engineering roles.
+```
 
-- **AI/ML Intern, Real Value Infospace** (Nov 2026 to present): semantic and geo search with Elasticsearch, deployed on AWS
-- **AI & Python Intern, Vidyarthi Mitra** (Dec 2025 to Jan 2026): Pandas pipelines that cut manual data cleaning by 60%
-- **Machine Learning Intern, Bharat Tele Clinic** (Aug to Nov 2025): face analytics on 10 devices, 10,000+ labelled data points
-- 3rd place in the S4DS Datathon at TCET, and about 190 LeetCode problems solved
+- **AI/ML Intern, Real Value Infospace** *(Nov 2026 – present)* — semantic + geo search with Elasticsearch, deployed on AWS
+- **AI & Python Intern, Vidyarthi Mitra** *(Dec 2025 – Jan 2026)* — Pandas pipelines that cut manual data cleaning by ~60%
+- **Machine Learning Intern, Bharat Tele Clinic** *(Aug – Nov 2025)* — face analytics across 10 devices, 10,000+ labelled data points
+- 3rd place, S4DS Datathon (TCET) · ~190 LeetCode problems solved
 
-## Tech stack
+<!-- wallpaper strip (assets/coding-wallpaper.jpg — cropped from "Coding wallpaper.jpeg", watermark removed) -->
+<p align="center"><img src="assets/coding-wallpaper.jpg" width="100%" alt="Circuit-board wallpaper collage of the technologies Rahul works with — Python, TypeScript, Docker, AWS, Elasticsearch and more"></p>
 
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=py,ts,js,dart&theme=dark" alt="Python, TypeScript, JavaScript, Dart">
+## `> TECH_STACK.EXE`
 
-**AI and search** (plus LangGraph, RAG, InsightFace and DeepFace)<br>
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,elasticsearch&theme=dark" alt="TensorFlow, scikit-learn, OpenCV, Elasticsearch">
+| Layer | Tools |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,ts,js,dart&theme=dark" alt="Python, TypeScript, JavaScript, Dart" height="28"> |
+| **AI & search** | <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,elasticsearch&theme=dark" alt="TensorFlow, scikit-learn, OpenCV, Elasticsearch" height="28"> · LangGraph · RAG · InsightFace · DeepFace |
+| **Backend & data** | <img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase,sqlite&theme=dark" alt="FastAPI, PostgreSQL, Supabase, SQLite" height="28"> |
+| **Web & mobile** | <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,threejs,vite&theme=dark" alt="React, Next.js, Flutter, three.js, Vite" height="28"> |
+| **Cloud & tools** | <img src="https://skillicons.dev/icons?i=aws,docker,workers,git&theme=dark" alt="AWS, Docker, Cloudflare Workers, Git" height="28"> |
 
-**Backend and data**<br>
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase,sqlite&theme=dark" alt="FastAPI, PostgreSQL, Supabase, SQLite">
+## `▣ FEATURED_PROJECTS`
 
-**Web and mobile**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,threejs,vite&theme=dark" alt="React, Next.js, Flutter, three.js, Vite">
+| Project | What it does | Stack | Link |
+|---|---|---|---|
+| **Semantic Search** | Hybrid BM25 + vector kNN, merged with reciprocal rank fusion; exact IDs routed directly | Elasticsearch · multilingual-e5 · ONNX · React | [repo](https://github.com/Raghav8690/semantic_search) |
+| **PlayRoom** | Browser game hub — solo games plus a 4–8 player party game; 3D **Roughhouse** in prototyping | TypeScript · React · Phaser · three.js · Cloudflare Workers | [repo](https://github.com/Raghav8690/PlayRoom) · [play ▶](https://playroom.gamingworld.workers.dev/) |
+| **3D Portfolio** | This profile's companion site — an explorable 3D portfolio | TypeScript · three.js · Vite | [demo ↗](https://portfolio-livid-pi-w0ek7wcxaa.vercel.app/) |
+| **Resolve.AI** | Hackathon support desk that matches new tickets to resolved ones, with guardrails + explanations | FastAPI · React · scikit-learn | [repo](https://github.com/Raghav8690/Resolve.AI) · [demo](https://resolve-ai-five.vercel.app/) |
+| **Nirikshak.AI** | SBI Hackathon prototype turning financial/life-event signals into explainable banking nudges | FastAPI · React · SQLAlchemy | [repo](https://github.com/Raghav8690/Nirakshak.Ai) · [demo](https://nirakshak-ai-two.vercel.app/) |
+| **LocalLens** | Mobile app for reporting civic issues with photos + location | Flutter · FastAPI · Supabase | [repo](https://github.com/Raghav8690/LocalLens) |
 
-**Cloud and tools**<br>
-<img src="https://skillicons.dev/icons?i=aws,docker,workers,git&theme=dark" alt="AWS, Docker, Cloudflare Workers, Git">
+**Also on the drive:** [LegalShield](https://github.com/Raghav8690/LegalShield) (legal-help agent) · [Research Literature Agent](https://github.com/Raghav8690/Hackanova_5.0) (citation crawler) · [AutoFill Vault](https://github.com/Raghav8690/AutoFill-Vault) (on-device form filler) · [Smart Detection](https://github.com/Anshumanrajpurohit/Smart_detction) (face analytics, hosted in Anshumanrajpurohit's repo)
 
-## Featured projects
+## `> CURRENTLY_BUILDING.LOG`
 
-### 🔎 [Semantic Search](https://github.com/Raghav8690/semantic_search)
-Hybrid search that runs BM25 and vector kNN side by side, merges them with reciprocal rank fusion and routes exact IDs directly.<br>
-`Elasticsearch` `multilingual-e5` `ONNX` `React`
-
-### 🎮 [PlayRoom](https://github.com/Raghav8690/PlayRoom) | [play it](https://playroom.gamingworld.workers.dev/)
-A browser game hub with solo games and a 4–8 player party game.<br>
-`TypeScript` `React` `Phaser` `three.js` `Cloudflare Workers`
-
-### 🎫 [Resolve.AI](https://github.com/Raghav8690/Resolve.AI) | [demo](https://resolve-ai-five.vercel.app/)
-Hackathon-built support desk that matches new tickets to resolved ones, applies guardrails and explains each decision.<br>
-`FastAPI` `React` `scikit-learn`
-
-### 🏦 [Nirikshak.AI](https://github.com/Raghav8690/Nirakshak.Ai) | [demo](https://nirakshak-ai-two.vercel.app/)
-SBI Hackathon prototype that turns financial and life-event signals into explainable banking nudges.<br>
-`FastAPI` `React` `SQLAlchemy`
-
-### 📍 [LocalLens](https://github.com/Raghav8690/LocalLens)
-Mobile app for reporting civic issues with photos and location.<br>
-`Flutter` `FastAPI` `Supabase`
-
-### 👁️ [Smart Detection](https://github.com/Anshumanrajpurohit/Smart_detction)
-Recognises unique visitors from camera images, estimates age and gender, and reduces double counting. Hosted in Anshumanrajpurohit’s repository.<br>
-`InsightFace` `DeepFace` `FastAPI` `Flutter`
-
-**More:** [LegalShield](https://github.com/Raghav8690/LegalShield) (legal-help agent), [Research Literature Agent](https://github.com/Raghav8690/Hackanova_5.0) (citation crawler), [AutoFill Vault](https://github.com/Raghav8690/AutoFill-Vault) (on-device form filler)
-
-## Currently
-
-- 🔭 Building search and AI services at my internship
+- 🔭 Shipping search & AI services at my internship (Elasticsearch on AWS)
 - 🕹️ Prototyping **Roughhouse**, a 3D party game for PlayRoom
-- 🌱 Learning agent workflows through [LangGraph and LangSmith practicals](https://github.com/Raghav8690/LangGraph_And_LangSmith_practicals)
+- 🌱 Learning agent workflows — [LangGraph & LangSmith practicals](https://github.com/Raghav8690/LangGraph_And_LangSmith_practicals)
 
-## GitHub activity
-
-<p align="center">
-  <img src="profile/stats.svg" height="165" alt="GitHub contribution statistics">
-  <img src="profile/top-langs.svg" height="165" alt="Most used languages">
-</p>
-<p align="center"><img src="profile/streak.svg" alt="GitHub streak"></p>
-<p align="center"><img src="profile/activity.svg" width="100%" alt="Animated contribution graph"></p>
-
-## Connect with me
+## `▣ GITHUB_ACTIVITY` — auto-updated every 6 hours
 
 <p align="center">
-  <a href="https://portfolio-livid-pi-w0ek7wcxaa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-17466B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:rajrahul32686@gmail.com"><img src="https://img.shields.io/badge/Email-17466B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://leetcode.com/Rahul_8690"><img src="https://img.shields.io/badge/LeetCode-17466B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
-  <a href="https://github.com/Raghav8690"><img src="https://img.shields.io/badge/GitHub-17466B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <!-- Add your LinkedIn ID, then delete these comment markers
-  <a href="https://www.linkedin.com/in/YOUR-ID"><img src="https://img.shields.io/badge/LinkedIn-17466B?style=for-the-badge" alt="LinkedIn"></a>
-  -->
+  <img src="profile/stats.svg" height="165" alt="GitHub stats — total commits, PRs and contributions">
+  <img src="profile/top-langs.svg" height="165" alt="Most used languages — Python first, then JavaScript and TypeScript">
 </p>
+<p align="center"><img src="profile/streak.svg" alt="GitHub streak — total contributions, current streak and longest streak"></p>
+<p align="center"><img src="profile/activity.svg" width="100%" alt="Animated snake eating the contribution graph"></p>
+
+<sub>Cards are regenerated by <code>.github/workflows/profile-cards.yml</code> (every 6 hours + on workflow changes) — total contributions, streak and commits stay current without manual edits.</sub>
+
+## `> CONNECT`
+
+<p align="center">
+  <a href="https://portfolio-livid-pi-w0ek7wcxaa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF7A29?style=for-the-badge&logo=vercel&logoColor=141432" alt="Portfolio"></a>
+  <a href="mailto:rajrahul32686@gmail.com"><img src="https://img.shields.io/badge/Email-5B2CB4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://leetcode.com/Rahul_8690"><img src="https://img.shields.io/badge/LeetCode-0E7C86?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+  <a href="https://github.com/Raghav8690"><img src="https://img.shields.io/badge/GitHub-141432?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+<p align="center"><sub>★ BEST VIEWED IN 800×600 ★ &nbsp;·&nbsp; © 1999–2026 Rahul Singh Rajpurohit &nbsp;·&nbsp; made with ♥ and pixels</sub></p>

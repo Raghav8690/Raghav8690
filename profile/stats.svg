@@ -1,19 +1,19 @@
 
       <svg
-        width="398.666663646698"
+        width="405.31250000000006"
         height="145"
-        viewBox="0 0 398.666663646698 145"
+        viewBox="0 0 405.31250000000006 145"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Rahul Singh Rajpurohit&#39;s GitHub Stats, Rank: C</title>
+        <title id="titleId">Rahul Singh Rajpurohit's GitHub Stats, Rank: C</title>
         <desc id="descId">Total Commits  : 368, Total PRs: 4, Contributed to (last year): 2</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #5EE6D0;
+            fill: #FF7A29;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -22,7 +22,7 @@
           }
           
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #E8F1F8;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #F8F3E6;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -33,7 +33,7 @@
       animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .rank-text {
-      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #E8F1F8;
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #F8F3E6;
       animation: scaleInAnimation 0.3s ease-in-out forwards;
     }
     .rank-percentile-header {
@@ -46,18 +46,18 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #FFB454;
+      fill: #12C2B2;
       display: block;
     }
 
     .rank-circle-rim {
-      stroke: #5EE6D0;
+      stroke: #FF7A29;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #5EE6D0;
+      stroke: #FF7A29;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -78,7 +78,6 @@
     }
   
   
-          
 
           
       /* Animations */
@@ -103,22 +102,16 @@
         </style>
 
         
-        <defs>
-          
-          
-        </defs>
-        
 
         <rect
           data-testid="card-bg"
-          class="card-bg"
           x="0.5"
           y="0.5"
           rx="4.5"
           height="99%"
           stroke="#e4e2e2"
-          width="397.666663646698"
-          fill="#0B1D33"
+          width="404.31250000000006"
+          fill="#0F1030"
           stroke-opacity="0"
         />
 
@@ -133,7 +126,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Rahul Singh Rajpurohit&#39;s GitHub Stats</text>
+      >Rahul Singh Rajpurohit's GitHub Stats</text>
     </g>
       </g>
     
@@ -155,7 +148,7 @@
       <text class="stat  bold" x="25" y="12.5">Total Commits:</text>
       <text
         class="stat  bold"
-        x="224.01"
+        x="219.01"
         y="12.5"
         data-testid="commits"
       >368</text>
@@ -170,7 +163,7 @@
       <text class="stat  bold" x="25" y="12.5">Total PRs:</text>
       <text
         class="stat  bold"
-        x="224.01"
+        x="219.01"
         y="12.5"
         data-testid="prs"
       >4</text>
@@ -185,7 +178,7 @@
       <text class="stat  bold" x="25" y="12.5">Contributed to (last year):</text>
       <text
         class="stat  bold"
-        x="224.01"
+        x="219.01"
         y="12.5"
         data-testid="contribs"
       >2</text>
