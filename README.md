@@ -38,6 +38,7 @@
   <img src="profile/top-langs.svg" height="165" alt="Most used languages">
 </p>
 <p align="center"><img src="profile/streak.svg" alt="GitHub streak"></p>
+<p align="center"><img src="profile/history.svg" width="100%" alt="All-time contribution history"></p>
 <p align="center"><img src="profile/activity.svg" width="100%" alt="Animated contribution graph"></p>
 
 ## ~/contact

@@ -2,7 +2,7 @@ name: Update profile cards
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,7 +17,7 @@ jobs:
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=Raghav8690&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&hide_border=true&bg_color=14123A&title_color=F26B2A&text_color=F2E6C9&icon_color=F26B2A
+          options: username=Raghav8690&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues,contribs&hide_border=true&bg_color=14123A&title_color=F26B2A&text_color=F2E6C9&icon_color=F26B2A
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -37,6 +37,11 @@ jobs:
         with:
           github_user_name: Raghav8690
           outputs: "profile/activity.svg?color_snake=#F26B2A&color_dots=#221F4D,#14605F,#1FA5A0,#2EC4B6,#9BE564"
+
+      - name: All-time activity graph
+        run: python3 scripts/history.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit cards
         run: |
