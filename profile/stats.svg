@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Rahul Singh Rajpurohit&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Commits  : 484, Total PRs: 33</desc>
+        <desc id="descId">Total Commits  : 495, Total PRs: 37</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 211.58008220841165;
+        stroke-dashoffset: 209.20758360238491;
       }
     }
   
@@ -158,7 +158,7 @@
         x="174.01"
         y="12.5"
         data-testid="commits"
-      >484</text>
+      >495</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -173,7 +173,7 @@
         x="174.01"
         y="12.5"
         data-testid="prs"
-      >33</text>
+      >37</text>
     </g>
   </g>
     </svg>
